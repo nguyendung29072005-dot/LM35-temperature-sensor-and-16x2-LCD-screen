@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"lm35_led16x2_stm32\startup_stm32f103xb.o"
+"lm35_led16x2_stm32\i2c-lcd.o"
+"lm35_led16x2_stm32\main.o"
+"lm35_led16x2_stm32\stm32f1xx_it.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_msp.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_gpio_ex.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_adc.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_adc_ex.o"
+"lm35_led16x2_stm32\stm32f1xx_hal.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_rcc.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_rcc_ex.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_gpio.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_dma.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_cortex.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_pwr.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_flash.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_flash_ex.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_exti.o"
+"lm35_led16x2_stm32\stm32f1xx_hal_i2c.o"
+"lm35_led16x2_stm32\system_stm32f1xx.o"
+--strict --scatter "lm35_led16x2_stm32\lm35_led16x2_stm32.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "lm35_led16x2_stm32.map" -o lm35_led16x2_stm32\lm35_led16x2_stm32.axf
